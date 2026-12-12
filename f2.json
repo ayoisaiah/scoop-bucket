@@ -1,19 +1,19 @@
 {
-    "version": "2.2.2",
+    "version": "2.3.0",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/ayoisaiah/f2/releases/download/v2.2.2/f2_2.2.2_windows_386.zip",
+            "url": "https://github.com/ayoisaiah/f2/releases/download/v2.3.0/f2_2.3.0_windows_386.zip",
             "bin": [
                 "f2.exe"
             ],
-            "hash": "f34478584a1a143ab0feb76255acb72b381c269d94148dc721341261f0692a49"
+            "hash": "88fe50a8f865dc21d14244f41fd72b6ef621e9edf7a88dcb8b2802dd8dfd3507"
         },
         "64bit": {
-            "url": "https://github.com/ayoisaiah/f2/releases/download/v2.2.2/f2_2.2.2_windows_amd64.zip",
+            "url": "https://github.com/ayoisaiah/f2/releases/download/v2.3.0/f2_2.3.0_windows_amd64.zip",
             "bin": [
                 "f2.exe"
             ],
-            "hash": "64eba7ddbadeca9cd5657b344058311f3c42d342c5e88f93a68d8f07fb8d0a53"
+            "hash": "3e56459d0b0cf28ca8a69dbfc84856395b794068bd81c4c9ad4fb841a505ef35"
         }
     },
     "homepage": "https://f2.freshman.tech",
